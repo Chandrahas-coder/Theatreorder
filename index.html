@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Theatre Snacks</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page">
+        <header class="topbar">
+            <div>
+                <h1>Movie Theatre Snacks</h1>
+                <p>Fast seat delivery during interval</p>
+            </div>
+            <div class="badge">Secure Checkout</div>
+        </header>
+
+        <main class="customer-layout">
+            <section class="menu-panel">
+                <div class="section-head">
+                    <h2>Menu</h2>
+                    <p>Select items and place your order</p>
+                </div>
+
+                <div id="menuList" class="menu-list"></div>
+            </section>
+
+            <aside class="cart-panel">
+                <div class="section-head">
+                    <h2>Your Order</h2>
+                    <p>Review before checkout</p>
+                </div>
+
+                <label for="seatNumber" class="label">Seat Number</label>
+                <input id="seatNumber" class="input" type="text" placeholder="Enter seat number (e.g. A12)" />
+
+                <div id="cartItems" class="cart-items"></div>
+
+                <div class="summary-row">
+                    <span>Total</span>
+                    <strong id="totalPrice">₹0</strong>
+                </div>
+
+                <button id="placeOrderBtn" class="primary-btn">
+                    Proceed to Checkout
+                </button>
+
+                <p class="trust-note">
+                    Orders are prepared for interval delivery. Payment integration ready for Razorpay.
+                </p>
+            </aside>
+        </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
